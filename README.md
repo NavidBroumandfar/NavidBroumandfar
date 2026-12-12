@@ -17,7 +17,7 @@
 
 <p>I explore these questions through my open-source projects and as the founder of <a href="https://limou.ai"><strong>limou</strong></a>, a personal creative AI agent, and <a href="https://www.senthira.com/evidence"><strong>Senthira</strong></a>, where I work on evaluating AI agents against business rules.</p>
 
-<p align="center"><a href="https://limou.ai"><picture><source media="(max-width: 979px)" srcset="docs/images/selected/limou-wordmark-small.svg?v=2"><img width="49%" src="docs/images/selected/limou-wordmark.svg?v=2" alt="limou. Your personal creative AI agent."></picture></a> <a href="https://www.senthira.com/evidence"><picture><source media="(max-width: 979px)" srcset="docs/images/selected/senthira-wordmark-small.svg"><img width="49%" src="docs/images/selected/senthira-wordmark.svg" alt="Senthira. Testing AI agents in finance."></picture></a></p>
+<p align="center"><a href="https://limou.ai"><picture><source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/NavidBroumandfar/e7627b7db436da98cd7e7ae1ec6c9fce27694dc6/docs/images/selected/limou-wordmark-small.svg"><img width="49%" src="https://raw.githubusercontent.com/NavidBroumandfar/NavidBroumandfar/e7627b7db436da98cd7e7ae1ec6c9fce27694dc6/docs/images/selected/limou-wordmark.svg" alt="limou. Your personal creative AI agent."></picture></a> <a href="https://www.senthira.com/evidence"><picture><source media="(max-width: 979px)" srcset="docs/images/selected/senthira-wordmark-small.svg"><img width="49%" src="docs/images/selected/senthira-wordmark.svg" alt="Senthira. Testing AI agents in finance."></picture></a></p>
 
 ## Certifications
 
