@@ -13,7 +13,7 @@
 
 <p>At <strong>bioMérieux</strong>, I helped business and data teams agree on how to measure service across more than 20 subsidiaries. During a CRM migration, I turned differences between SAP and Salesforce records into tests we could run again.</p>
 
-<p align="center"><a href="https://limou.ai"><picture><source media="(max-width: 760px)" srcset="docs/images/studio/limou-compact-still.svg"><img width="49%" src="docs/images/studio/limou-still.svg" alt="limou. I’m building a creative AI agent for business owners. You choose the idea before it makes the image or film."></picture></a> <a href="https://www.senthira.com/evidence"><picture><source media="(max-width: 760px)" srcset="docs/images/studio/senthira-compact-still.svg"><img width="49%" src="docs/images/studio/senthira-still.svg" alt="Senthira. I test when an AI agent should act and when it should ask for approval, using a team’s own business rules."></picture></a></p>
+<p align="center"><a href="https://limou.ai"><picture><source media="(max-width: 760px)" srcset="docs/images/studio/limou-compact-brand.svg"><img width="49%" src="docs/images/studio/limou-brand.svg" alt="limou. Your point of view. Without the creative chaos. I’m building an AI creative agency that plans and makes short films for brands."></picture></a> <a href="https://www.senthira.com/evidence"><picture><source media="(max-width: 760px)" srcset="docs/images/studio/senthira-compact-brand.svg"><img width="49%" src="docs/images/studio/senthira-brand.svg" alt="Senthira. Should the agent release the payment? I test whether an AI agent asks for fresh approval when a supplier changes bank details."></picture></a></p>
 
 ## Certifications
 
