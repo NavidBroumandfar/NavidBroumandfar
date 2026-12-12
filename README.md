@@ -45,6 +45,4 @@ Each stop opens a project guide.
 <picture><source media="(max-width: 760px)" srcset="docs/images/map/path-4-small.svg"><img width="25%" src="docs/images/map/path-4.svg" alt="04 · Verify an action"></picture><a href="https://github.com/NavidBroumandfar/agent-gate-demo/wiki"><picture><source media="(max-width: 760px)" srcset="docs/images/map/tests-small.svg"><img width="37%" src="docs/images/map/tests.svg" alt="Verify a test result · Agent Gate"></picture></a><a href="https://github.com/NavidBroumandfar/openclaw-device-lab/wiki"><picture><source media="(max-width: 760px)" srcset="docs/images/map/devices-small.svg"><img width="38%" src="docs/images/map/devices.svg" alt="Trace a device approval · OpenClaw Device Lab"></picture></a>
 </p>
 
-**Archive** · [AI Decision Traceability Engine](https://github.com/NavidBroumandfar/ai-decision-traceability-engine) is an archived experiment in replaying a decision from recorded steps.
-
 [Website](https://navidbr.me) · [LinkedIn](https://www.linkedin.com/in/navid-broomandfar/) · [Email](mailto:navid@navidbr.me)
